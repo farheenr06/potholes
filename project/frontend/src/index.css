@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1B1B1D;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* The signature element: a jagged, torn-edge cutout evoking a pothole's
+   fractured rim. Applied to the hero frame and key cards. */
+.pothole-frame {
+  clip-path: polygon(
+    3% 12%, 10% 4%, 22% 8%, 34% 2%, 47% 7%, 58% 1%, 71% 6%, 83% 2%,
+    93% 9%, 99% 20%, 97% 33%, 100% 46%, 96% 58%, 99% 71%, 94% 83%,
+    98% 93%, 87% 98%, 76% 94%, 64% 99%, 52% 95%, 40% 100%, 28% 96%,
+    16% 99%, 6% 91%, 1% 79%, 4% 66%, 0% 54%, 5% 41%, 1% 28%
+  );
+}
+
+.torn-corner {
+  clip-path: polygon(
+    0 4%, 3% 0, 97% 0, 100% 3%, 100% 97%, 97% 100%, 4% 100%, 0 96%
+  );
+}
+
+/* Dashed lane-line divider used to connect workflow steps like mile
+   markers along a road being travelled. */
+.lane-line {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #F4B324 0,
+    #F4B324 24px,
+    transparent 24px,
+    transparent 44px
+  );
+  width: 6px;
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid #F4B324;
+  outline-offset: 3px;
+}
+
+.mono-tag {
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.02em;
+}
