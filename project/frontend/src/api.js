@@ -3,7 +3,7 @@ import axios from 'axios';
 // Set VITE_API_URL in a .env file at the frontend root to point at your
 // deployed backend (e.g. https://your-app.onrender.com). Defaults to the
 // local Flask dev server.
-const API_URL = import.meta.env.VITE_API_URL || 'https://potholes-3.onrender.com';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
 export const api = axios.create({ baseURL: API_URL });
 
